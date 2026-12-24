@@ -79,7 +79,7 @@ Schwab asks you to sign in again every 7 days. The Schwab button turns amber a d
 
 ---
 
-TapeRDR Trader is free software from Tape Reader LLC, provided as is. It is not financial advice. Trading involves risk, and you are responsible for every order you send. Not affiliated with Charles Schwab & Co. By using it you agree to the **[Terms & risk](TERMS.md)**, which the app also shows the first time you open it.
+© 2026 Tape Reader LLC. TapeRDR Trader is free to use, provided as is. You may not copy, change, rebrand, sell or share its code. It is not financial advice. Trading involves risk, and you are responsible for every order you send. Not affiliated with Charles Schwab & Co. By using it you agree to the **[Terms & risk](TERMS.md)**, which the app also shows the first time you open it.
 
 ## Found a bug?
 Click **🐞 Report a bug** in TapeRDR Trader (top bar, or the 📖 Help guide). It opens a report on this page's **Issues** tab with your version and recent messages filled in. Your keys, account numbers and balances are never included. No GitHub account? Click **Copy report** and email it to **tapereaderllc@gmail.com**.
@@ -93,4 +93,4 @@ When a new version is out, TapeRDR Trader shows a small card with what's new and
 
 ---
 
-TapeRDR Trader is free software from Tape Reader LLC, provided as is. It is not financial advice. Trading involves risk, and you are responsible for every order you send. Not affiliated with Charles Schwab & Co. By using it you agree to the **[Terms & risk](TERMS.md)**, which the app also shows the first time you open it.
+© 2026 Tape Reader LLC. TapeRDR Trader is free to use, provided as is. You may not copy, change, rebrand, sell or share its code. It is not financial advice. Trading involves risk, and you are responsible for every order you send. Not affiliated with Charles Schwab & Co. By using it you agree to the **[Terms & risk](TERMS.md)**, which the app also shows the first time you open it.

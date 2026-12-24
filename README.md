@@ -80,17 +80,3 @@ Schwab asks you to sign in again every 7 days. The Schwab button turns amber a d
 ---
 
 © 2026 Tape Reader LLC. TapeRDR Trader is free to use, provided as is. You may not copy, change, rebrand, sell or share its code. It is not financial advice. Trading involves risk, and you are responsible for every order you send. Not affiliated with Charles Schwab & Co. By using it you agree to the **[Terms & risk](TERMS.md)**, which the app also shows the first time you open it.
-
-## Found a bug?
-Click **🐞 Report a bug** in TapeRDR Trader (top bar, or the 📖 Help guide). It opens a report on this page's **Issues** tab with your version and recent messages filled in. Your keys, account numbers and balances are never included. No GitHub account? Click **Copy report** and email it to **tapereaderllc@gmail.com**.
-
-When a new version is out, TapeRDR Trader shows a small card with what's new and a Download button (it checks this page's **Releases** once a day).
-
-## Safety
-- The first time you open it, the app shows a short **Terms & risk** agreement. LIVE can't be turned on until you agree.
-- The app only listens on `127.0.0.1`, so no other computer can reach it.
-- Real orders are sent only after you turn on LIVE, and each one is a click by you. Limits are under 🔌 Schwab → 🛡 Order limits: max shares, max contracts, max dollars per order, and a daily loss limit that turns LIVE off for the day.
-
----
-
-© 2026 Tape Reader LLC. TapeRDR Trader is free to use, provided as is. You may not copy, change, rebrand, sell or share its code. It is not financial advice. Trading involves risk, and you are responsible for every order you send. Not affiliated with Charles Schwab & Co. By using it you agree to the **[Terms & risk](TERMS.md)**, which the app also shows the first time you open it.

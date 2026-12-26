@@ -45,5 +45,3 @@ TapeRDR Trader is independent. It isn't made, endorsed or supported by Charles S
 ## 11. Changes
 
 These terms can change with a new version. When they do, you'll be asked to agree again before you keep using TapeRDR Trader.
-
-*Draft for review by Tape Reader LLC's lawyer before the public release.*

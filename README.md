@@ -9,7 +9,7 @@ A free trading screen for your own Schwab account. Built for active day traders 
 - **📓 Trade journal** that fills itself in: every round trip, plus your tags, notes, stats, an equity curve and a calendar
 - **🔔 Order alerts**: a different sound and a pop-up card for each fill, partial fill, reject, cancel and stop
 - **Schwab health light** with a Flatten everything button
-- Share your layout as a file, and use the phone view on the go
+- Share your layout as a file
 
 Your Schwab keys and sign-in stay on **your** computer. They only ever go to Schwab.
 
